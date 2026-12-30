@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="i" id="form">
+            <h2>Personal Information</h2>
+            <form>
+            <h4>First Name</h4>
+            <input type="text" placeholder="Enter your first name" required id="fname">
+            <h4>Last Name</h4>
+            <input type="text" placeholder="Enter your last name" required id="lname">
+            <h4>Email</h4>
+            <input type="email" placeholder="Enter your email" style="width:650px;" required id="email">
+            <button type="button">OK</button>
+            <h4>Phone</h4>
+            <input type="tel" placeholder="Enter your phone number" required id="phone">
+            <p>Format:(xxx) xxx-xxxx</p>
+            <h4>Employee ID</h4>
+            <input type="text" placeholder="Enter your employee ID" required id="employeeId">
+            <h4>Department</h4>
+            <select required id="department">
+              <option value="" selected disabled hidden>Select Department</option>
+                <option value="">Cardiology</option>
+                <option value="">Neurology</option>
+                <option value="">Orthopedics</option>
+                <option value="">Pediatrics</option>
+                <option value="">Radiology</option>
+                <option value="">Dermatology</option>
+            </select>
+            <h4>Start Date</h4>
+            <input type="date" id="date"> 
+            
+        </div>
+        <div class="j">
+            <button type="reset" style="background-color: aliceblue; color:rgb(32, 115, 240);margin:0px 0px 0px 500px;">Cancel</button>
+            <button type="submit" >Submit</button>
+        </div>
+    </form>
+    </div>
+    <script src="script2.js"></script>
+</body>
+</html>

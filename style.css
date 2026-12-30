@@ -1,11 +1,52 @@
+body{
+    overflow-x: hidden;
+    background-color: aliceblue;
+}
+.box{
+    position: absolute;
+    top:80px;
+    background-color: rgb(255, 255, 255);
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    white-space: nowrap;
 
+}
+.tt1{
+    flex:1;
+    overflow: hidden;
+}
+.tt1 p{
+    display: inline-block;
+    animation:tt1 30s linear infinite;
+    white-space: nowrap;
+    font-size: 20px;
+    padding:0px 0px 10px 0px; 
+    color:royalblue;
+}
+@keyframes tt1 {
+    from{
+         transform: translateX(60%);
+    }
+    to{
+        transform: translateX(-60%);
+    }
+}
+.tt2 button{
+    width:120px;
+    height:42px;
+    border-radius:5px 5px 5px 5px;
+    background-color: rgb(32, 115, 240);
+    color:white;
+
+}
 .section1{
     display: flex;
     justify-content: space-around;
     background-color: aliceblue;
     height: 80px;
     position:fixed;
-    width:1350.5px;
+    width:100%;
 }
 *{
     margin: 0;
@@ -48,6 +89,7 @@ button:hover{
     margin-top: 80px;
     width:1350.5px;
     height:700px;
+    
 }
 .text {
     position: absolute;
@@ -167,6 +209,7 @@ button:hover{
 .container{
     background-color: aliceblue;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
 }
 .patient{
     display: flex;
@@ -222,7 +265,7 @@ button:hover{
     display: grid;
     grid-template-columns: 2fr 1fr 1fr 1fr;
     position: absolute;
-    top:1700px;
+    top:1840px;
     height:28vh;
     width:225.5vh;
     border-radius: 0px 0px 10px 10px;
@@ -258,3 +301,29 @@ p{
 .section7 h2{
     margin:0px 0px 10px 0px;
 }
+.section8{
+    background-color: aliceblue;
+    position: absolute;
+    top:1750px;
+    display:flex;
+    justify-content: space-between;
+    padding:0px 0px 0px 230px;
+    
+}
+.i{
+    margin:0px 0px 50px 330px;
+    color:rgb(8, 8, 99);
+    position:relative;
+    bottom:20px;
+    font-size: 15px;
+}
+.section8 button{
+     font-size: 20px;
+    border-radius: 10px;
+    background-color: rgb(32, 115, 240);
+    color:white;
+    padding:10px 20px 10px 20px;
+    border:none;
+    font-weight: bold;
+}
+
